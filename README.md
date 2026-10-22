@@ -1,5 +1,5 @@
 ## About Me
-As a CS student at FAU, I specialize in software engineering, web development, and graphic design.
+I'm Francesca Dumary, a student at Florida Atlantic University pursuing a Master of Science degree in Computer Science. I specialize in software engineering, web development, and graphic design. I earned a Bachelor of Science degree in Computer Science from FAU in August 2026. Previously, I was a Product Development intern for Devin, where I prototyped an AI Companion specializing in wellness. I am currently the Administrative Officer for the FAU Chapter of Women in Engineering and Computer Science (WIECS), an organization dedicated to supporting female students at FAU's College of Engineering and Computer Science. I have also participated in hackathons, where I developed software projects and sparked a passion for programming.
 
 ## Featured Projects
 
